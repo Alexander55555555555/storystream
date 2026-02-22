@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StoryStream - Affordable Audiobooks</title>
+<style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333;}
+    header { background:#2a3f54; color:white; padding:20px; text-align:center;}
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+    .container { width:90%; max-width:1000px; margin:20px auto;}
+    .book { display:flex; background:white; margin-bottom:20px; padding:15px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .book img { width:120px; height:auto; margin-right:20px;}
+    .book-details { flex:1;}
+    .book-details h2 { margin-top:0;}
+    .audio-player { margin-top:10px;}
+    .buy-button { margin-top:10px; display:inline-block; padding:10px 20px; background:#2a3f54; color:white; text-decoration:none; border-radius:5px;}
+    footer { text-align:center; padding:20px; background:#eee; margin-top:40px;}
+    .categories { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px;}
+    .category { background:#2a3f54; color:white; padding:10px 15px; border-radius:5px; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>StoryStream</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="container" id="home">
+    <h2>Featured Books</h2>
+
+    <!-- Example Book -->
+    <div class="book">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/ACD_Study_in_Scarlet_1887.jpg" alt="Sherlock Holmes Cover">
+        <div class="book-details">
+            <h2>Sherlock Holmes: A Study in Scarlet</h2>
+            <p>Join Sherlock Holmes and Dr. Watson on their first thrilling adventure. Public domain classic.</p>
+            <div class="audio-player">
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <a class="buy-button" href="https://www.paypal.com/paypalme/YOURPAYPALID/1">Buy for £1</a>
+        </div>
+    </div>
+
+    <!-- Another Book Example -->
+    <div class="book">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Three_Little_Pigs_%281909%29.png" alt="Three Little Pigs Cover">
+        <div class="book-details">
+            <h2>The Three Little Pigs</h2>
+            <p>A timeless fairy tale about three clever pigs and a hungry wolf. Public domain classic.</p>
+            <div class="audio-player">
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <a class="buy-button" href="https://www.paypal.com/paypalme/YOURPAYPALID/1">Buy for £1</a>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="categories">
+    <h2>Categories</h2>
+    <div class="categories">
+        <a class="category" href="#mystery">Mystery</a>
+        <a class="category" href="#kids">Kids</a>
+        <a class="category" href="#classics">Classics</a>
+    </div>
+</div>
+
+<div class="container" id="about">
+    <h2>About StoryStream</h2>
+    <p>StoryStream is your go-to website for affordable, public domain audiobooks. Listen to classics like Sherlock Holmes and timeless fairy tales for just £1 per book!</p>
+</div>
+
+<footer>
+    &copy; 2026 StoryStream. All rights reserved.
+</footer>
+
+</body>
+</html>
